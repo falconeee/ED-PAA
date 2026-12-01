@@ -218,3 +218,8 @@ __marimo__/
 
 .DS_Store
 *.txt
+
+# delivery readmes of assignment 2 are versioned; the delivery package is not
+!readme.txt
+*.tar.gz
+*.zip

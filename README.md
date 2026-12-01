@@ -1,7 +1,7 @@
 # ED-PAA — Data Structures and Algorithm Design and Analysis
 
 Material for the Data Structures and Algorithm Design and Analysis course:
-lecture slides, lab solutions and assignment 1, all in Python.
+lecture slides, lab solutions and assignments 1 and 2, all in Python.
 
 ## Repository structure
 
@@ -15,7 +15,13 @@ ED-PAA/
 │   ├── 04-lab-ordenacao/
 │   ├── 05-lab-mergesort/
 │   └── 06-lab-quicksort/
-└── trabalho-t1/      # assignment 1: B-tree stored in a binary file (see EXPLANATION.md)
+├── trabalho-t1/      # assignment 1: B-tree stored in a binary file (see EXPLANATION.md)
+└── trabalho-t2/      # assignment 2: shortest paths with Dijkstra
+    ├── enunciado/    # handouts (PDF) and report guidelines; the test cases are not versioned
+    ├── p1/           # part 1 (see p1/EXPLANATION.md and p1/results.md)
+    ├── p2/           # part 2: one folder per question, 2.1, 2.2 and 2.3 (see p2/EXPLANATION.md)
+    ├── relatorio_rascunho.md, relatorio.tex   # report (Portuguese)
+    └── empacota.py   # builds the delivery package T2-<id>-EDPAA-2026-2.tar.gz
 ```
 
 ### Lectures
@@ -91,3 +97,15 @@ input/
 
 In lab 04 the files go in `input/in/<type>/` and are named `1K<type>.txt`,
 `10K<type>.txt` and `100K<type>.txt`; in labs 05 and 06, in `input/<type>/<N>.txt`.
+
+Assignment 2 reads the test cases from `trabalho-t2/enunciado/casos_teste_v3/` (provided with
+the handout):
+
+```bash
+cd trabalho-t2/p1
+python3 trab2.py ../enunciado/casos_teste_v3/caso_teste_medio_1.txt saida.txt
+python3 experimentos.py              # timing and memory of versions v1, v2 and v3
+
+cd ../p2
+python3 experimentos.py              # timing per phase of each question
+```
