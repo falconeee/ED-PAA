@@ -4,7 +4,7 @@
 
 This document gathers what you need to know to understand, explain and submit the assignment. The measurements
 are in [`results.md`](results.md). The report (in Portuguese, for the professor), which covers both parts, is in
-[`../relatorio_rascunho.md`](../relatorio_rascunho.md) and [`../relatorio.tex`](../relatorio.tex), and part 2 is in
+[`../relatorio/`](../relatorio/relatorio.md) (Markdown version and the submitted PDF), and part 2 is in
 [`../p2`](../p2/EXPLANATION.md).
 
 ## 1. Overview
@@ -161,4 +161,6 @@ python3 executa.py v1 entrada.txt saida.txt
 - Name and student ID are in the header of every code file. They also go on the report cover.
 - `readme.txt` (Portuguese) summarizes this folder for the professor. Only `.py` files and `readme.txt` are delivered.
 - `../empacota.py` builds `T2-2025130748-EDPAA-2026-2.tar.gz`, with this folder as `p1/` and part 2 as `p2/`.
+  It holds only the implementation `.py` files and `readme.txt`; the measurement scripts (`executa.py`,
+  `experimentos.py`, `geraCaso.py`) stay in the repository but out of the package.
 - Test-case files (`*.txt`, including `casos_gerados/`) are not versioned; `readme.txt` is the exception.

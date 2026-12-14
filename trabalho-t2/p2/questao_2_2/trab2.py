@@ -28,7 +28,7 @@
 #   linha 169  ordemPorCusto: chave (centavos, índice) sobre a ordem de
 #              fechamento; Timsort (list.sort, linha 175) ou insertion sort
 # e em ordenacao.py, linha 31: insertion sort do Laboratório 04, usado na
-# comparação (executa.py --ordenacao insercao).
+# comparação de desempenho descrita no relatório.
 #
 # Análise de desempenho da nova ordenação, com V nós e I inversões (pares de
 # mesmo custo fora da ordem dos nomes):

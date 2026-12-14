@@ -16,10 +16,6 @@ ARQUIVOS E TADs (4 TADs opacos)
     filaPrioridade.py   TAD FilaPrioridadeIndexada: min-heap binário indexado
     caminhosMinimos.py  TAD CaminhosMinimos: Dijkstra com heap (v1), Dijkstra
                         denso (v2, v3), caminhos, ordenação e saída
-    executa.py          roda qualquer versão e mede o tempo de cada fase e a
-                        memória: python executa.py v1|v2|v3 entrada saida
-    experimentos.py     tabelas de tempo e memória do relatório
-    geraCaso.py         gera casos sintéticos grandes no formato do enunciado
 
 ENTRADA
     - A linha do nó i tem os V - 1 pesos para os demais nós, na ordem canônica

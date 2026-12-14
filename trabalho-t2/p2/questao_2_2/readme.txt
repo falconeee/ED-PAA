@@ -28,7 +28,7 @@ ONDE FOI IMPLEMENTADO
                    fechamento; Timsort (list.sort, linha 175) ou insertion sort
     ordenacao.py
         linha  31  insertion sort do Laboratório 04, usado na comparação
-                   (python executa.py v3 entrada saida --ordenacao insercao)
+                   (ordemPorCusto(C, INSERCAO))
     O mesmo texto está no cabeçalho do trab2.py.
 
 ANÁLISE DE DESEMPENHO DA NOVA ORDENAÇÃO (V nós, I inversões)

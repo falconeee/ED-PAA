@@ -3,7 +3,7 @@
 **Estruturas de Dados e Introdução à Projeto e Análise de Algoritmos — 2026/2**
 **Aluno:** Gabriel Falcone da Silva — **Matrícula:** 2025130748
 
-> Versão em Markdown do relatório. A versão para impressão é `relatorio.tex`, com o mesmo conteúdo.
+> Versão em Markdown do relatório. A versão entregue é o PDF `Relatório_T2_GabrielFalcone.pdf`, nesta mesma pasta.
 
 ## 1. Introdução
 

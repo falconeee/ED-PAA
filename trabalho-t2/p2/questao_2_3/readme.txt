@@ -40,7 +40,6 @@ ONDE FOI IMPLEMENTADO
                                      aumentaPrioridade/insere(v, -nd) nas
                                      linhas 115 e 117
     trab2.py              linha  73  chamada de dijkstraHeapDenso
-    executa.py            linha  28  versão v4 (python executa.py v4 entrada saida)
     O mesmo texto está no cabeçalho do trab2.py.
 
 ORDEM DE CRESCIMENTO E IMPACTO NO DESEMPENHO (V nós, E arestas, K relaxações

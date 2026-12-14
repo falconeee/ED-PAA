@@ -223,3 +223,6 @@ __marimo__/
 !readme.txt
 *.tar.gz
 *.zip
+
+# binary file created by assignment 1 at run time
+trabalho-t1/arvoreB.bin

@@ -12,8 +12,8 @@
 #
 # Versão usada (v3, a melhoria proposta): grafo lido do arquivo sob demanda,
 # uma linha por vez, e Dijkstra denso O(V^2). A memória ocupada é O(V) em vez
-# de O(V^2). As outras versões, usadas na comparação do relatório, podem ser
-# executadas com executa.py.
+# de O(V^2). As outras versões (v1 e v2) continuam em grafo.py e
+# caminhosMinimos.py e são comparadas no relatório.
 
 import sys
 
